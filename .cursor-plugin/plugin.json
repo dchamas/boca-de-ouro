@@ -1,0 +1,22 @@
+{
+  "name": "boca-de-ouro",
+  "description": "\\|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português que cheira a máquina até ele soar como gente, sem mexer no que ele diz.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Denis Chamas"
+  },
+  "homepage": "https://github.com/dchamas/boca-de-ouro",
+  "repository": "https://github.com/dchamas/boca-de-ouro",
+  "license": "MIT",
+  "keywords": [
+    "escrita",
+    "edição",
+    "revisão",
+    "português",
+    "pt-br",
+    "prosa",
+    "estilo",
+    "humanizar",
+    "gírias"
+  ]
+}
