@@ -26,6 +26,8 @@ Gíria sem marcação de região é nacional.
 | deu ruim / deu bom | deu errado / deu certo | Deu ruim no servidor. | corrente |
 | rolar | acontecer | Vai rolar reunião? | corrente |
 | rolê | passeio, saída | Um rolê no centro. | corrente |
+| curtir | gostar, aproveitar | Curti muito o show. | corrente |
+| numa boa | sem problema, tranquilamente | Eu voltaria numa boa. | corrente |
 | treta | briga, problema | Deu treta no grupo. | corrente |
 | zoar, zoeira | brincar, bagunça | Tô zoando. | corrente |
 | mico | vexame | Paguei um mico. | corrente |
