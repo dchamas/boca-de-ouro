@@ -237,7 +237,7 @@ Varia muito de estado para estado. Os itens com sigla são daquele estado.
 
 ## 5. Expressões idiomáticas
 
-Cabem em qualquer dose, inclusive no Tempero. Uma por parágrafo no máximo.
+Cabem em qualquer dose, inclusive na Leve. Uma por parágrafo no máximo.
 
 | Expressão | Sentido |
 |---|---|
@@ -515,7 +515,7 @@ Humor de quintal. Fora de texto engraçado, prefira a palavra comum.
 
 ## 8. Como dosar na prática
 
-- **Tempero:** fique nas seções 1 e 5, mais uma palavra saborosa sem marca de região por texto.
-- **Boteco:** seções 1 e 4, uma gíria por frase; seção 5, uma expressão por parágrafo; seção 6 com parcimônia; da seção 3, só se o usuário disser de onde é a voz.
-- **Rasgado:** escolha uma tabela da seção 3 e some as seções 1, 4 e 5; da seção 6, só o que combinar com a região e a idade. Geração Z (seção 2) só se a voz for jovem.
+- **Leve:** fique nas seções 1 e 5, mais uma palavra saborosa sem marca de região por texto.
+- **Coloquial:** seções 1 e 4, uma gíria por frase; seção 5, uma expressão por parágrafo; seção 6 com parcimônia; da seção 3, só se o usuário disser de onde é a voz.
+- **Regional:** escolha uma tabela da seção 3 e some as seções 1, 4 e 5; da seção 6, só o que combinar com a região e a idade. Geração Z (seção 2) só se a voz for jovem.
 - Gíria datada e gíria jovem não se misturam.
