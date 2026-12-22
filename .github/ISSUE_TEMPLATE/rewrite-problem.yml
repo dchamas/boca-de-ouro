@@ -1,0 +1,44 @@
+name: Problema na reescrita
+description: Uma reescrita deixou uma marca passar, mudou o sentido, inventou um fato ou editou demais.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: problem
+    attributes:
+      label: O que deu errado
+      options:
+        - Uma marca sobreviveu à reescrita
+        - A reescrita acrescentou ou perdeu um fato
+        - A reescrita mudou texto que estava bom
+        - Outra coisa
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Texto de entrada
+      description: O texto que você deu ao Boca de Ouro. Tire qualquer coisa privada.
+    validations:
+      required: true
+  - type: textarea
+    id: call
+    attributes:
+      label: Como você chamou
+      description: O agente e o modelo usados, e o seu prompt exato.
+      placeholder: "Claude Code, Opus 5.5: /boca-de-ouro e colei o texto"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Resultado
+      description: O que o Boca de Ouro devolveu.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que deveria ter feito
+      description: Cite a frase errada e diga o que um escritor cuidadoso escreveria. Diga o número do padrão se souber.
+    validations:
+      required: true

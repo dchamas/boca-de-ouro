@@ -1,0 +1,24 @@
+name: Marca nova
+description: Um sinal de texto de IA que nenhum padrão atual pega.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: before
+    attributes:
+      label: Exemplo
+      description: Texto real que mostra a marca. Tire qualquer coisa privada.
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: Como uma pessoa escreveria
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Por que nenhum padrão atual cobre isso
+      description: Diga qual é o padrão existente mais próximo e por que ele não pega este caso. A maioria das marcas novas cabe num padrão que já existe.
+    validations:
+      required: true
