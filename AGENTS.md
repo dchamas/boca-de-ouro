@@ -11,7 +11,7 @@ Mantenha a skill portátil. Não escreva instruções que a prendam a uma ou dua
 ## Arquivos principais
 
 - `SKILL.md` é a fonte da verdade e o único arquivo de skill do repositório. Contém metadados YAML portáteis, uma explicação de por que texto de IA soa como soa, o perfil medido da prosa brasileira editada e padrões numerados em seis seções, do mais forte ao mais fraco.
-- `assets/` guarda os divisores em SVG que o README usa entre as seções. São só decoração; nenhum texto depende deles.
+- Os divisores entre as seções do README são ASCII art em blocos `text`. São só decoração; mantenha em ASCII puro e com até 78 colunas.
 - `references/girias.md` é o repertório do Modo Boca Solta: gírias, expressões e palavras saborosas, com sentido e validade. O `SKILL.md` manda ler esse arquivo antes de escrever com gíria.
 - `README.md` explica instalação, uso e padrões.
 - `BENCHMARK.md` registra como a versão foi testada e o que os testes mudaram.

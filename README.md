@@ -25,7 +25,13 @@ O Boca de Ouro reescreve texto em português com marcas de IA para que soe natur
 
 O Boca de Ouro edita para quem lê. Enganar detector de IA não é o objetivo, e os detectores continuam marcando boa parte do que ele produz.
 
-<p align="center"><img src="assets/divisor-boca.svg" alt="Boca sorrindo com um dente de ouro" width="720"></p>
+```text
+                              .-~~~-.  .-~~~-.
+                            .'       \/       '.
+ - - - - - - - - - - - -   (  |__|__|$$|__|__|  )   - - - - - - - - - - - -
+                            '.                .'
+                              '-.__________.-'
+```
 
 ## O que tem de brasileiro aqui
 
@@ -41,7 +47,14 @@ Traduzir um guia feito para o inglês não resolve, porque os vícios de IA em p
 
 Ao todo são [30 padrões](#os-30-padrões), numerados do mais forte ao mais fraco.
 
-<p align="center"><img src="assets/divisor-conversa.svg" alt="Cafezinho, boca falando e pandeiro" width="720"></p>
+```text
+      ) )                                .------------.
+     ( (            .-~~~-.  .-~~~-.    (  opa, bora?  )       .-o--o-.
+    .-----.       .'  |__|$$|__|__|  '.  '-.----------'       o  .--.  o
+    |~~~~~|]     (                    )  /                    | (    ) |
+    '-----'       '.    .------.    .'                        o  '--'  o
+   '-------'        '-.__________.-'                           '-o--o-'
+```
 
 ## Modos e como ativar
 
@@ -82,7 +95,12 @@ O repertório fica em [`references/girias.md`](references/girias.md): mais de 35
 
 As regras valem para as três doses: uma região por vez, gíria tem idade, fato e número ficam inteiros, nada de caricatura ("naum"), nada que rebaixe grupo de gente, e nada de gíria em contrato, bula, demissão ou luto.
 
-<p align="center"><img src="assets/divisor-bandeirinhas.svg" alt="Fio de bandeirinhas de festa junina" width="720"></p>
+```text
+ _________________________________________________________________________
+  \ B / \ O / \ C / \ A / \ * / \ D / \ E / \ * / \ O / \ U / \ R / \ O /
+   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /
+    v     v     v     v     v     v     v     v     v     v     v     v
+```
 
 ## Instalação
 
@@ -165,7 +183,11 @@ O Boca de Ouro segue o ritmo, o vocabulário, a pontuação e as manias da amost
 
 Os padrões valem para qualquer língua; só a lista de palavras vigiadas é do português. Se o texto está em inglês ou espanhol, a skill aplica a mesma lógica com o vocabulário daquela língua.
 
-<p align="center"><img src="assets/divisor-calcadao.svg" alt="Ondas de calçadão em pedra portuguesa" width="720"></p>
+```text
+  _.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-.
+  "'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'"
+  _.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-._.-'""'-.
+```
 
 ## Como funciona
 
@@ -189,7 +211,13 @@ A versão 1.1.0 foi testada em cinco rodadas cegas: textos de chatbot gerados po
 
 O que dá para dizer com honestidade: qualquer reescrita ganha de lavada do texto original de chatbot (último lugar em 40 de 40 julgamentos). Entre a skill e um pedido simples a um bom modelo, a diferença é pequena e oscilou de rodada para rodada. A vantagem mais firme da versão final apareceu na fidelidade: ela inventa bem menos detalhe. Os avaliadores são modelos, não gente, e as amostras são pequenas.
 
-<p align="center"><img src="assets/divisor-boca.svg" alt="Boca sorrindo com um dente de ouro" width="720"></p>
+```text
+                              .-~~~-.  .-~~~-.
+                            .'       \/       '.
+ - - - - - - - - - - - -   (  |__|__|$$|__|__|  )   - - - - - - - - - - - -
+                            '.                .'
+                              '-.__________.-'
+```
 
 ## Os 30 padrões
 
@@ -255,7 +283,15 @@ Os padrões estão numerados por força e frequência. Os seis primeiros justifi
 |---|--------|-------|--------|
 | 30 | **Chover no molhado** | Uma resposta que refaz o diagnóstico e prova o plano antes de dizer a decisão | Comece pela decisão; o resto vai para o ticket |
 
-<p align="center"><img src="assets/divisor-praia.svg" alt="Sol, coqueiros e mar" width="720"></p>
+```text
+            __ \ | / __                             __ \ | / __
+           '  '-\|/-'  '          \  |  /          '  '-\|/-'  '
+            .--'/|\'--.            .---.            .--'/|\'--.
+           '    ||    '         --(     )--        '    ||    '
+                ||                 '---'                ||
+                ||                /  |  \               ||
+      ~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-~-^-
+```
 
 ## Exemplo completo
 
@@ -292,7 +328,12 @@ Os padrões estão numerados por força e frequência. Os seis primeiros justifi
 
 A dose leve muda pouco de propósito: três gírias no texto inteiro, e o resto fica igual à versão limpa.
 
-<p align="center"><img src="assets/divisor-bandeirinhas.svg" alt="Fio de bandeirinhas de festa junina" width="720"></p>
+```text
+ _________________________________________________________________________
+  \ B / \ O / \ C / \ A / \ * / \ D / \ E / \ * / \ O / \ U / \ R / \ O /
+   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /   \ /
+    v     v     v     v     v     v     v     v     v     v     v     v
+```
 
 ## Fontes e referências
 
