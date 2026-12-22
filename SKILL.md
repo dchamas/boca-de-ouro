@@ -443,7 +443,7 @@ Entre neste modo quando o usuário pedir texto com gíria, "tom de rua", "bem br
 
 O repertório fica em `references/girias.md`: gíria nacional, de internet, por região (Rio, São Paulo, Minas, Nordeste, Sul, Norte), de futebol, de bar e de trabalho, expressões idiomáticas e palavras saborosas, cada uma com sentido e validade. Leia o arquivo antes de escrever neste modo. Se ele não estiver disponível, use só gíria que você tem certeza de que um brasileiro reconhece.
 
-**Dose.** Pergunte ou deduza uma de três:
+**Dose.** O usuário escolhe no pedido: "boca solta leve", "boca solta coloquial" ou "boca solta regional" seguido da região. "Boca solta" sem dose é a Coloquial. Se pedirem gíria sem falar em dose, deduza pelo gênero do texto ou pergunte. São três:
 
 - *Leve.* Texto normal com uma gíria nacional a cada três ou quatro frases. Serve para post, newsletter e e-mail entre colegas.
 - *Coloquial (padrão).* Fala escrita: "pra", "tá", "tô", "cê", "né", "a gente". Gíria em quase toda frase, uma só por frase.
@@ -466,6 +466,8 @@ A fala escrita ("tá", "pra", "a gente") não gasta a cota de gíria; a cota con
 
 **Antes (neutro):**
 > A entrega atrasou dois dias porque o caminhão quebrou na estrada. O pedido chega na sexta-feira e o frete será devolvido.
+**Depois (leve):**
+> Deu ruim na entrega: o caminhão quebrou na estrada e atrasamos dois dias. O pedido chega na sexta-feira e o frete será devolvido.
 **Depois (coloquial, sem região):**
 > Deu ruim na entrega: o caminhão quebrou na estrada e a gente atrasou dois dias. Seu pedido chega na sexta, e o frete a gente devolve, fechou?
 **Depois (regional, mineiro):**

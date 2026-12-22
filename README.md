@@ -25,6 +25,8 @@ O Boca de Ouro reescreve texto em português com marcas de IA para que soe natur
 
 O Boca de Ouro edita para quem lê. Enganar detector de IA não é o objetivo, e os detectores continuam marcando boa parte do que ele produz.
 
+<p align="center"><img src="assets/divisor-boca.svg" alt="Boca sorrindo com um dente de ouro" width="720"></p>
+
 ## O que tem de brasileiro aqui
 
 Traduzir um guia feito para o inglês não resolve, porque os vícios de IA em português são outros. O Boca de Ouro cobre os que são próprios da língua:
@@ -39,27 +41,48 @@ Traduzir um guia feito para o inglês não resolve, porque os vícios de IA em p
 
 Ao todo são [30 padrões](#os-30-padrões), numerados do mais forte ao mais fraco.
 
-## Modo Boca Solta
+<p align="center"><img src="assets/divisor-conversa.svg" alt="Cafezinho, boca falando e pandeiro" width="720"></p>
 
-Peça texto "com gíria", "bem brasileiro", "do jeito que a gente fala" ou na voz de uma região, e a skill passa a escrever com gíria, em vez de só limpar o texto. São três doses:
+## Modos e como ativar
 
-| Dose | Como soa | Para quê |
-|------|----------|----------|
-| **Leve** | Texto normal com uma gíria nacional a cada três ou quatro frases | Post, newsletter, e-mail entre colegas |
-| **Coloquial** (padrão) | Fala escrita: "pra", "tá", "a gente", uma gíria por frase | WhatsApp, legenda, recado |
-| **Regional** | A voz de um lugar e de uma idade, carregada | Personagem, campanha regional, humor |
+O Boca de Ouro tem dois modos. O **padrão** tira as marcas de IA e não põe gíria nenhuma. O **Boca Solta** reescreve com gíria, em três doses. Você escolhe na primeira linha do pedido, e o texto vem embaixo.
 
-```
-/boca-de-ouro modo boca solta, dose regional, mineiro
+| Você quer | Escreva na primeira linha | O que sai |
+|-----------|---------------------------|-----------|
+| Só tirar as marcas de IA | `/boca-de-ouro` | Texto limpo, sem gíria |
+| Um toque de gíria | `/boca-de-ouro boca solta leve` | Texto normal com uma gíria nacional a cada três ou quatro frases |
+| Tom de conversa | `/boca-de-ouro boca solta` | Fala escrita ("pra", "tá", "a gente") com uma gíria por frase |
+| A voz de uma região | `/boca-de-ouro boca solta regional, mineiro` | O jeito de falar de um lugar, carregado |
 
-A entrega atrasou dois dias porque o caminhão quebrou na estrada. O pedido chega na sexta-feira e o frete será devolvido.
-```
+Três detalhes:
 
+- "Boca solta" sem dose vale como **coloquial**, a dose do meio.
+- A dose **regional** precisa de uma região: carioca, paulista, mineiro, nordestino, gaúcho ou nortista. Se você não disser, a skill pergunta.
+- Sem "boca solta" no pedido, a skill nunca põe gíria no texto.
+
+Sem a barra também funciona: "reescreve com gíria, dose leve" ou "passa pro jeito gaúcho de falar" ativam o mesmo modo.
+
+### O mesmo texto em cada dose
+
+**Entrada:**
+> A entrega atrasou dois dias porque o caminhão quebrou na estrada. O pedido chega na sexta-feira e o frete será devolvido.
+
+**`boca solta leve`**
+> Deu ruim na entrega: o caminhão quebrou na estrada e atrasamos dois dias. O pedido chega na sexta-feira e o frete será devolvido.
+
+**`boca solta`** (coloquial)
+> Deu ruim na entrega: o caminhão quebrou na estrada e a gente atrasou dois dias. Seu pedido chega na sexta, e o frete a gente devolve, fechou?
+
+**`boca solta regional, mineiro`**
 > Ô trem custoso: o caminhão quebrou na estrada e a entrega atrasou dois dias. Mas ó, na sexta o pedido tá aí, e o frete a gente devolve, uai.
+
+### De onde vem a gíria
 
 O repertório fica em [`references/girias.md`](references/girias.md): mais de 350 entradas entre gíria nacional, de internet e geração Z, regional (Rio, São Paulo, Minas, Nordeste, Sul, Norte), de futebol, de bar e de trabalho, expressões idiomáticas e palavras saborosas como borogodó, ziriguidum, fuzuê e escafeder-se. Cada entrada traz sentido e validade (corrente, jovem, datada, regional), e há uma lista de palavras para usar com cuidado ou não usar.
 
-As regras do modo: uma região por vez, gíria tem idade, fato e número ficam inteiros, nada de caricatura ("naum"), nada que rebaixe grupo de gente, e nada de gíria em contrato, bula, demissão ou luto.
+As regras valem para as três doses: uma região por vez, gíria tem idade, fato e número ficam inteiros, nada de caricatura ("naum"), nada que rebaixe grupo de gente, e nada de gíria em contrato, bula, demissão ou luto.
+
+<p align="center"><img src="assets/divisor-bandeirinhas.svg" alt="Fio de bandeirinhas de festa junina" width="720"></p>
 
 ## Instalação
 
@@ -108,6 +131,14 @@ Ou peça em linguagem comum:
 Tira o sotaque de IA deste texto: [seu texto]
 ```
 
+Para escrever com gíria, ponha o modo na primeira linha (as opções estão em [Modos e como ativar](#modos-e-como-ativar)):
+
+```
+/boca-de-ouro boca solta leve
+
+[cole o texto aqui]
+```
+
 Para reescrever um arquivo, dê o caminho:
 
 ```
@@ -134,6 +165,8 @@ O Boca de Ouro segue o ritmo, o vocabulário, a pontuação e as manias da amost
 
 Os padrões valem para qualquer língua; só a lista de palavras vigiadas é do português. Se o texto está em inglês ou espanhol, a skill aplica a mesma lógica com o vocabulário daquela língua.
 
+<p align="center"><img src="assets/divisor-calcadao.svg" alt="Ondas de calçadão em pedra portuguesa" width="720"></p>
+
 ## Como funciona
 
 Um modelo de linguagem escreve o que tem mais chance de vir a seguir, então por padrão faz a escolha que serve ao maior número de leitores e assuntos. Uma pessoa escolhe para um leitor e um assunto. Cada marca que o Boca de Ouro procura é uma forma dessa escolha automática: uma frase que faz cena em vez de dar um fato, ritmo ou formatação aplicados por regra, linguiça enchida, sobra do chat, ou uma resposta que chove no molhado.
@@ -155,6 +188,8 @@ A versão 1.1.0 foi testada em cinco rodadas cegas: textos de chatbot gerados po
 | 5 | 8 novos | Versão final contra o pedido simples | Final preferida em 10 de 16; detalhes inventados: 6 contra 16 |
 
 O que dá para dizer com honestidade: qualquer reescrita ganha de lavada do texto original de chatbot (último lugar em 40 de 40 julgamentos). Entre a skill e um pedido simples a um bom modelo, a diferença é pequena e oscilou de rodada para rodada. A vantagem mais firme da versão final apareceu na fidelidade: ela inventa bem menos detalhe. Os avaliadores são modelos, não gente, e as amostras são pequenas.
+
+<p align="center"><img src="assets/divisor-boca.svg" alt="Boca sorrindo com um dente de ouro" width="720"></p>
 
 ## Os 30 padrões
 
@@ -220,9 +255,11 @@ Os padrões estão numerados por força e frequência. Os seis primeiros justifi
 |---|--------|-------|--------|
 | 30 | **Chover no molhado** | Uma resposta que refaz o diagnóstico e prova o plano antes de dizer a decisão | Comece pela decisão; o resto vai para o ticket |
 
+<p align="center"><img src="assets/divisor-praia.svg" alt="Sol, coqueiros e mar" width="720"></p>
+
 ## Exemplo completo
 
-**Antes (com sotaque de IA):**
+**Antes (com marcas de IA):**
 > Recentemente passei cinco dias inesquecíveis em Lisboa, em outubro, e deixa eu te contar — essa cidade roubou completamente o meu coração. Desde o momento em que fiz check-in no meu charmoso hotel empoleirado no alto do histórico bairro de Alfama, eu sabia que estava em um lugar verdadeiramente especial.
 >
 > Sim, as famosas ladeiras são desafiadoras — com inúmeras escadas entre o hotel e todo o resto, minhas pernas certamente sentiram! — mas cada subida recompensa com vistas panorâmicas de tirar o fôlego que fazem tudo valer a pena.
@@ -243,6 +280,19 @@ Os padrões estão numerados por força e frequência. Os seis primeiros justifi
 > A parte de Lisboa de que mais gostei começa um ou dois quarteirões acima das praças principais, onde as ruas ficam quietas e ninguém tem pressa. O Castelo de São Jorge tem uma boa vista dos telhados e uma fila longa para chegar a ela.
 >
 > Eu voltaria, na primavera da próxima vez, e com sapatos melhores.
+
+**Depois, no Modo Boca Solta (dose leve):**
+> Passei cinco dias em Lisboa em outubro. Meu hotel ficava no alto de Alfama, com um monte de escadas entre ele e todo o resto, e minhas pernas sentiram cada degrau. A vista lá de cima pagou a subida.
+>
+> Todo mundo manda andar no Elétrico 28, então fui dar esse rolê. O trajeto levou uns quarenta minutos, e a maior parte do bonde era turista tirando foto pela janela. Os pastéis de nata da Pastéis de Belém são os famosos, mas o meu preferido veio de um lugar na Graça, ainda quente do forno.
+>
+> A parte de Lisboa que mais curti começa um ou dois quarteirões acima das praças principais, onde as ruas ficam quietas e ninguém tem pressa. O Castelo de São Jorge tem uma boa vista dos telhados e uma fila longa para chegar a ela.
+>
+> Eu voltaria numa boa, na primavera da próxima vez, e com sapatos melhores.
+
+A dose leve muda pouco de propósito: três gírias no texto inteiro, e o resto fica igual à versão limpa.
+
+<p align="center"><img src="assets/divisor-bandeirinhas.svg" alt="Fio de bandeirinhas de festa junina" width="720"></p>
 
 ## Fontes e referências
 
