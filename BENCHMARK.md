@@ -94,5 +94,5 @@ O "fato que falta" em todas as colunas é o nome da autora num post em primeira 
 - Cada condição foi executada uma vez por rodada; não há medida de variação entre execuções.
 - As amostras são pequenas (6 a 12 textos por rodada).
 - Os textos de entrada foram gerados para parecer chatbot; texto real de usuário pode se comportar de outro jeito.
-- O Modo Boca Solta não entrou no benchmark. Foi testado em quatro amostras lidas à mão (tempero, boteco, rasgado carioca e rasgado gaúcho), e as ambiguidades apontadas pelo próprio agente viraram ajustes nas regras e no repertório.
+- O Modo Boca Solta não entrou no benchmark. Foi testado em quatro amostras lidas à mão (leve, coloquial, regional carioca e regional gaúcho), e as ambiguidades apontadas pelo próprio agente viraram ajustes nas regras e no repertório.
 - Os ajustes feitos depois da rodada 5 (slogan de venda no §18, regras de contagem do Modo Boca Solta) não foram testados.

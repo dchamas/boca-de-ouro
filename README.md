@@ -9,10 +9,10 @@
 ╚═════╝  ╚═════╝  ╚═════╝╚═╝  ╚═╝    ╚═════╝ ╚══════╝     ╚═════╝  ╚═════╝ ╚═╝  ╚═╝ ╚═════╝
 
 
-                 texto com cara de gente · sem conversa pra boi dormir
+                          texto em português que soa natural
 ```
 
-O Boca de Ouro reescreve texto em português que cheira a máquina até ele soar como gente, sem mexer no que ele diz. E, quando você pede, escreve com gíria brasileira de verdade, do "uai" ao "bah". Ele parte do guia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), que os editores da Wikipédia usam para pegar texto gerado, e foi calibrado com 215 mil palavras de prosa brasileira editada. Funciona no Claude Code, no Codex, no Cursor e em qualquer agente que aceite skills.
+O Boca de Ouro reescreve texto em português com marcas de IA para que soe natural, sem alterar o conteúdo. Quando você pede, também escreve com gíria brasileira. Ele parte do guia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), que os editores da Wikipédia usam para pegar texto gerado, e foi calibrado com 215 mil palavras de prosa brasileira editada. Funciona no Claude Code, no Codex, no Cursor e em qualquer agente que aceite skills.
 
 **Antes:**
 > É com imensa alegria que anunciamos que os rascunhos compartilhados finalmente chegaram! 🚀 Por meses, nossa própria equipe se afogava em arquivos chamados final_v7.docx — e sabíamos que tinha que existir um jeito melhor. Agora duas pessoas podem editar o mesmo documento ao mesmo tempo, com cada mudança aparecendo ao vivo para as duas. Não é só uma funcionalidade; é uma nova forma de colaborar. Além disso, os comentários ficam ancorados na frase exata a que se referem, mesmo quando o texto em volta evolui. E o melhor? Está disponível hoje em todos os planos, totalmente grátis. Pense nisso.
@@ -20,14 +20,14 @@ O Boca de Ouro reescreve texto em português que cheira a máquina até ele soar
 **Depois:**
 > Os rascunhos compartilhados saíram hoje. Durante meses a nossa equipe passou de mão em mão arquivos chamados final_v7.docx, então criamos um jeito de duas pessoas editarem o mesmo documento ao mesmo tempo, com a mudança de uma aparecendo ao vivo para a outra. Os comentários ficam presos à frase de que falam, mesmo quando o texto em volta muda. É grátis em todos os planos.
 
-**Depois, no Modo Boca Solta (dose boteco):**
+**Depois, no Modo Boca Solta (dose coloquial):**
 > Saiu o rascunho compartilhado, pessoal. A gente passou meses jogando final_v7.docx de um lado pro outro, até que deu ranço e resolvemos: agora duas pessoas editam o mesmo documento ao mesmo tempo, e o que uma muda aparece na hora pra outra. O comentário fica grudado na frase dele, mesmo se o texto em volta mudar. E é na faixa, em todos os planos.
 
-O Boca de Ouro edita para leitores de carne e osso. Enganar detector de IA não é o objetivo, e os detectores continuam marcando boa parte do que ele produz.
+O Boca de Ouro edita para quem lê. Enganar detector de IA não é o objetivo, e os detectores continuam marcando boa parte do que ele produz.
 
 ## O que tem de brasileiro aqui
 
-Tradução de guia gringo não resolve texto em português, porque a máquina erra diferente na nossa língua. O Boca de Ouro vigia o que só existe aqui:
+Traduzir um guia feito para o inglês não resolve, porque os vícios de IA em português são outros. O Boca de Ouro cobre os que são próprios da língua:
 
 - **Conectivos de redação do Enem:** "Além disso", "Nesse sentido", "Dessa forma", "Em suma", "Vale ressaltar".
 - **Tradutês:** "no final do dia", "é sobre", "endereçar um problema", "uma poderosa ferramenta". Português pensado em inglês.
@@ -41,23 +41,23 @@ Ao todo são [30 padrões](#os-30-padrões), numerados do mais forte ao mais fra
 
 ## Modo Boca Solta
 
-Peça texto "com gíria", "bem brasileiro", "do jeito que a gente fala" ou na voz de uma região, e a skill troca de marcha: em vez de só limpar, escreve com gíria. São três doses:
+Peça texto "com gíria", "bem brasileiro", "do jeito que a gente fala" ou na voz de uma região, e a skill passa a escrever com gíria, em vez de só limpar o texto. São três doses:
 
 | Dose | Como soa | Para quê |
 |------|----------|----------|
-| **Tempero** | Texto normal com uma gíria nacional a cada três ou quatro frases | Post, newsletter, e-mail entre colegas |
-| **Boteco** (padrão) | Fala escrita: "pra", "tá", "a gente", uma gíria por frase | WhatsApp, legenda, recado |
-| **Rasgado** | A voz de um lugar e de uma idade, carregada | Personagem, campanha regional, humor |
+| **Leve** | Texto normal com uma gíria nacional a cada três ou quatro frases | Post, newsletter, e-mail entre colegas |
+| **Coloquial** (padrão) | Fala escrita: "pra", "tá", "a gente", uma gíria por frase | WhatsApp, legenda, recado |
+| **Regional** | A voz de um lugar e de uma idade, carregada | Personagem, campanha regional, humor |
 
 ```
-/boca-de-ouro modo boca solta, dose rasgado, mineiro
+/boca-de-ouro modo boca solta, dose regional, mineiro
 
 A entrega atrasou dois dias porque o caminhão quebrou na estrada. O pedido chega na sexta-feira e o frete será devolvido.
 ```
 
 > Ô trem custoso: o caminhão quebrou na estrada e a entrega atrasou dois dias. Mas ó, na sexta o pedido tá aí, e o frete a gente devolve, uai.
 
-O repertório mora em [`references/girias.md`](references/girias.md): mais de 350 entradas entre gíria nacional, de internet e geração Z, regional (Rio, São Paulo, Minas, Nordeste, Sul, Norte), de futebol, de boteco e de firma, expressões idiomáticas e palavras saborosas como borogodó, ziriguidum, fuzuê e escafeder-se. Cada entrada traz sentido e validade (corrente, jovem, datada, regional), e há uma lista de palavras para usar com cuidado ou não usar.
+O repertório fica em [`references/girias.md`](references/girias.md): mais de 350 entradas entre gíria nacional, de internet e geração Z, regional (Rio, São Paulo, Minas, Nordeste, Sul, Norte), de futebol, de bar e de trabalho, expressões idiomáticas e palavras saborosas como borogodó, ziriguidum, fuzuê e escafeder-se. Cada entrada traz sentido e validade (corrente, jovem, datada, regional), e há uma lista de palavras para usar com cuidado ou não usar.
 
 As regras do modo: uma região por vez, gíria tem idade, fato e número ficam inteiros, nada de caricatura ("naum"), nada que rebaixe grupo de gente, e nada de gíria em contrato, bula, demissão ou luto.
 

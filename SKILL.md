@@ -1,7 +1,7 @@
 ---
 name: boca-de-ouro
 description: |
-  \|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português que cheira a máquina até ele soar como gente, sem mexer no que ele diz.
+  \|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português com marcas de IA para que soe natural, sem alterar o conteúdo.
   Use ao editar ou revisar prosa em PT-BR com marcas de IA: "não é X, é Y", frase de efeito
   fechando parágrafo, "Além disso" e "Nesse sentido" abrindo frase, trincas, travessão em toda
   linha, "fundamental" e "robusto", "possui" no lugar de "tem", negrito de enfeite, títulos em
@@ -13,7 +13,7 @@ metadata:
   version: "1.1.0"
 ---
 
-# Boca de Ouro: tirar o sotaque de máquina do texto
+# Boca de Ouro: tirar as marcas de IA do texto em português
 
 ```text
    ___  ____  ________     ___  ____  ____  __  _____  ____
@@ -22,10 +22,10 @@ metadata:
 /____/\____/\___/_/ |_| /____/___/  \____/\____/_/|_|\____/
 
 
-  texto com cara de gente · sem conversa pra boi dormir
+  texto em português que soa natural
 ```
 
-Reescreva texto em português que soa gerado até ele soar escrito por uma pessoa de carne e osso, brasileira, com assunto e leitor na cabeça. Mantenha o que o texto diz. Não invente nada. Corte sem dó o que só enfeita.
+Reescreva texto em português que soa gerado até ele soar escrito por uma pessoa, brasileira, com assunto e leitor na cabeça. Mantenha o que o texto diz. Não invente nada. Corte o que só enfeita.
 
 ## Por que texto de IA soa assim
 
@@ -441,13 +441,13 @@ O modelo escreve para um leitor que não compartilha contexto nenhum, porque iss
 
 Entre neste modo quando o usuário pedir texto com gíria, "tom de rua", "bem brasileiro", "boca solta", "do jeito que a gente fala" ou a voz de uma região. Vale para reescrever e para escrever do zero. Fora desses pedidos, não ponha gíria no texto de ninguém.
 
-O repertório fica em `references/girias.md`: gíria nacional, de internet, por região (Rio, São Paulo, Minas, Nordeste, Sul, Norte), de futebol, de boteco e de firma, expressões idiomáticas e palavras saborosas, cada uma com sentido e validade. Leia o arquivo antes de escrever neste modo. Se ele não estiver disponível, use só gíria que você tem certeza de que um brasileiro reconhece.
+O repertório fica em `references/girias.md`: gíria nacional, de internet, por região (Rio, São Paulo, Minas, Nordeste, Sul, Norte), de futebol, de bar e de trabalho, expressões idiomáticas e palavras saborosas, cada uma com sentido e validade. Leia o arquivo antes de escrever neste modo. Se ele não estiver disponível, use só gíria que você tem certeza de que um brasileiro reconhece.
 
 **Dose.** Pergunte ou deduza uma de três:
 
-- *Tempero.* Texto normal com uma gíria nacional a cada três ou quatro frases. Serve para post, newsletter e e-mail entre colegas.
-- *Boteco (padrão).* Fala escrita: "pra", "tá", "tô", "cê", "né", "a gente". Gíria em quase toda frase, uma só por frase.
-- *Rasgado.* A voz de um lugar e de uma idade, carregada: até duas marcas por frase, contando vocativo e interjeição. Exige saber a região; se o usuário não disse, pergunte.
+- *Leve.* Texto normal com uma gíria nacional a cada três ou quatro frases. Serve para post, newsletter e e-mail entre colegas.
+- *Coloquial (padrão).* Fala escrita: "pra", "tá", "tô", "cê", "né", "a gente". Gíria em quase toda frase, uma só por frase.
+- *Regional.* A voz de um lugar e de uma idade, carregada: até duas marcas por frase, contando vocativo e interjeição. Exige saber a região; se o usuário não disse, pergunte.
 
 A fala escrita ("tá", "pra", "a gente") não gasta a cota de gíria; a cota conta gíria, expressão idiomática e palavra saborosa.
 
@@ -466,9 +466,9 @@ A fala escrita ("tá", "pra", "a gente") não gasta a cota de gíria; a cota con
 
 **Antes (neutro):**
 > A entrega atrasou dois dias porque o caminhão quebrou na estrada. O pedido chega na sexta-feira e o frete será devolvido.
-**Depois (boteco, sem região):**
+**Depois (coloquial, sem região):**
 > Deu ruim na entrega: o caminhão quebrou na estrada e a gente atrasou dois dias. Seu pedido chega na sexta, e o frete a gente devolve, fechou?
-**Depois (rasgado, mineiro):**
+**Depois (regional, mineiro):**
 > Ô trem custoso: o caminhão quebrou na estrada e a entrega atrasou dois dias. Mas ó, na sexta o pedido tá aí, e o frete a gente devolve, uai.
 
 ## Quando não agir

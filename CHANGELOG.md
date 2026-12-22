@@ -4,7 +4,7 @@
 
 Versão mais brasileira, com modo de gíria e benchmark.
 
-- **Modo Boca Solta.** Quando pedirem texto com gíria, a skill escreve ou reescreve em três doses (tempero, boteco, rasgado), com dez regras: uma região por vez, gíria tem idade, fato e número intactos, sem caricatura, sem palavra que rebaixe grupo de gente.
+- **Modo Boca Solta.** Quando pedirem texto com gíria, a skill escreve ou reescreve em três doses (leve, coloquial, regional), com dez regras: uma região por vez, gíria tem idade, fato e número intactos, sem caricatura, sem palavra que rebaixe grupo de gente.
 - **Repertório de gírias** em `references/girias.md`, com mais de 350 entradas: coringas nacionais, internet e geração Z, seis regiões, futebol, boteco, dinheiro e firma, expressões idiomáticas e palavras saborosas (borogodó, ziriguidum, fuzuê, escafeder-se), cada uma com sentido e validade, mais uma lista de palavras para usar com cuidado.
 - **Três padrões novos**, 30 no total: §9 Frases de régua, §21 Tradutês e §22 Papo de coach e LinkedInês.
 - **Nomes com sotaque.** §3 virou Filosofia de para-choque, §4 Enrolação antes do ponto, §6 Conectivos de redação do Enem, §10 Travessão para tudo, §11 Em cima do muro, §12 Burocratês e gerundismo, §18 Papo de folheto, §30 Chover no molhado. As seções A, C e F também mudaram de nome.
