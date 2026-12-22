@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 72" width="720" height="72" role="img" aria-label="Cafezinho, boca falando e pandeiro">
+<title>Cafezinho, boca falando e pandeiro</title>
+<g stroke="#D9A520" stroke-width="1.5" stroke-linecap="round" opacity=".7"><line x1="40" y1="36" x2="110" y2="36"/><line x1="195" y1="36" x2="300" y2="36"/><line x1="500" y1="36" x2="532" y2="36"/><line x1="608" y1="36" x2="680" y2="36"/></g><g transform="translate(150 38)"><path d="M-16,-6 H16 Q16,14 0,14 Q-16,14 -16,-6 Z" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.5"/><path d="M16,-2 Q26,-2 26,4 Q26,10 14,9" fill="none" stroke="#8C8C8C" stroke-width="1.5"/><ellipse cx="0" cy="-6" rx="14" ry="3" fill="#5A3A22"/><path d="M-24,17 H24" stroke="#8C8C8C" stroke-width="2" stroke-linecap="round"/><path d="M-6,-14 q-4,-5 0,-10 M4,-14 q-4,-5 0,-10" fill="none" stroke="#8C8C8C" stroke-width="1.5" stroke-linecap="round"/></g><g transform="translate(360 38) scale(0.9)">
+<path d="M-44,-6 Q-22,-22 0,-12 Q22,-22 44,-6 Q30,26 0,28 Q-30,26 -44,-6 Z" fill="#D9423A"/>
+<path d="M-34,-5 Q0,-10 34,-5 Q24,18 0,19 Q-24,18 -34,-5 Z" fill="#4A1414"/>
+<path d="M-31,-5 Q0,-10 31,-5 L28,2 Q0,-2 -28,2 Z" fill="#FFFFFF"/>
+<path d="M-18,12 Q0,4 18,12 Q10,19 0,19 Q-10,19 -18,12 Z" fill="#E8776F"/>
+<path d="M8,-8.6 L19,-7.4 L18,0.2 L8,-1 Z" fill="#D9A520"/>
+</g>
+<path d="M387.0,11.2 L389.0,16.2 L394.0,18.2 L389.0,20.2 L387.0,25.2 L385.0,20.2 L380.0,18.2 L385.0,16.2 Z" fill="#D9A520"/><g transform="translate(448 22)"><path d="M-30,-14 H30 Q36,-14 36,-8 V8 Q36,14 30,14 H-14 L-30,24 L-24,14 H-30 Q-36,14 -36,8 V-8 Q-36,-14 -30,-14 Z" fill="none" stroke="#2E9E5B" stroke-width="2" stroke-linejoin="round"/><circle cx="-14" cy="0" r="3" fill="#2E9E5B"/><circle cx="0" cy="0" r="3" fill="#2E9E5B"/><circle cx="14" cy="0" r="3" fill="#2E9E5B"/></g><g transform="translate(570 36)"><circle r="24" fill="#F2C230"/><circle r="16" fill="#FFF7DC" stroke="#D9A520" stroke-width="1.5"/><circle cx="20.0" cy="0.0" r="3.2" fill="#8C8C8C"/><circle cx="10.0" cy="17.3" r="3.2" fill="#8C8C8C"/><circle cx="-10.0" cy="17.3" r="3.2" fill="#8C8C8C"/><circle cx="-20.0" cy="0.0" r="3.2" fill="#8C8C8C"/><circle cx="-10.0" cy="-17.3" r="3.2" fill="#8C8C8C"/><circle cx="10.0" cy="-17.3" r="3.2" fill="#8C8C8C"/></g>
+</svg>

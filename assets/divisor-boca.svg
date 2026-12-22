@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 72" width="720" height="72" role="img" aria-label="Boca sorrindo com um dente de ouro">
+<title>Boca sorrindo com um dente de ouro</title>
+<g stroke="#D9A520" stroke-width="1.5" stroke-linecap="round" opacity=".7"><line x1="40" y1="36" x2="290" y2="36"/><line x1="430" y1="36" x2="680" y2="36"/></g>
+<g transform="translate(360 36) scale(1.0)">
+<path d="M-46,-8 Q-22,-22 0,-12 Q22,-22 46,-8 Q24,24 0,24 Q-24,24 -46,-8 Z" fill="#D9423A"/>
+<path d="M-36,-6 Q0,2 36,-6 Q20,13 0,13 Q-20,13 -36,-6 Z" fill="#FFFFFF"/>
+<g stroke="#D8D8D8" stroke-width="1"><line x1="-12" y1="-2" x2="-11" y2="11"/><line x1="0" y1="-1" x2="0" y2="13"/><line x1="12" y1="-2" x2="11" y2="11"/><line x1="-24" y1="-4" x2="-21" y2="7"/><line x1="24" y1="-4" x2="21" y2="7"/></g>
+<path d="M0.6,-1.2 L12,-2.4 L11,11.2 L0.6,13 Z" fill="#D9A520"/>
+</g>
+<path d="M390.0,7.0 L392.0,12.0 L397.0,14.0 L392.0,16.0 L390.0,21.0 L388.0,16.0 L383.0,14.0 L388.0,12.0 Z" fill="#D9A520"/>
+</svg>
