@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boca de Ouro"
+  short_description: '\|_|_|$|_|_|/ Tira o sotaque de máquina do texto em português e, se pedirem, escreve com gíria'
+  default_prompt: "Use $boca-de-ouro para reescrever este texto com a minha voz, sem mudar os fatos."
