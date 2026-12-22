@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "boca-de-ouro",
-  "description": "\\|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português que cheira a máquina até ele soar como gente, sem mexer no que ele diz.",
+  "description": "\\|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português com marcas de IA para que soe natural, sem alterar o conteúdo.",
   "version": "1.1.0",
   "author": {
     "name": "Denis Chamas",

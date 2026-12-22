@@ -10,7 +10,7 @@
     {
       "name": "boca-de-ouro",
       "source": "./",
-      "description": "\\|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português que cheira a máquina até ele soar como gente, sem mexer no que ele diz.",
+      "description": "\\|_|_|$|_|_|/ Boca de Ouro: reescreve texto em português com marcas de IA para que soe natural, sem alterar o conteúdo.",
       "license": "MIT",
       "keywords": [
         "escrita",
